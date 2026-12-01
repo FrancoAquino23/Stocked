@@ -59,8 +59,8 @@ cd frontend && ng test --watch=false --browsers=ChromeHeadless
 
 ## En vivo
 
-- Frontend: `<pendiente>`
-- Backend: `<pendiente>`
+- Frontend: https://gentle-grass-08e64481e.5.azurestaticapps.net
+- Backend: https://stocked-api-francisco-ekdydsgvfshbcbdf.westus2-01.azurewebsites.net
 
 Desplegado en Azure (Static Web Apps + App Service + Database for PostgreSQL). Las credenciales
 viven como variables de entorno del servicio, nunca en el repositorio.
